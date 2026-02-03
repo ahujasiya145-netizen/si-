@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIF Productions | SII Film</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff5f8;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #f6b1c3, #f8cdda);
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: #fff;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+    }
+
+    .hero {
+      height: 85vh;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 52px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    section {
+      padding: 70px 10%;
+    }
+
+    .about {
+      background: #ffe4ec;
+      border-radius: 16px;
+      padding: 50px;
+      text-align: center;
+    }
+
+    .about h3 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h4 {
+      color: #e75480;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: linear-gradient(135deg, #f6b1c3, #f8cdda);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      font-size: 14px;
+    }
+
+    @media(max-width:768px) {
+      header {
+        flex-direction: column;
+      }
+      nav {
+        margin-top: 10px;
+      }
+      .hero h2 {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>SIF Productions</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h2>SII Film</h2>
+      <p>Crafting cinematic stories with passion, creativity and vision.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="about">
+      <h3>About Us</h3>
+      <p>
+        SIF Productions (SII Film) is a creative film production company dedicated to 
+        storytelling, visual excellence and cinematic innovation. We produce short films, 
+        documentaries, advertisements, music videos and digital content.
+      </p>
+    </div>
+
+    <h3 style="text-align:center;margin-top:60px;font-size:32px;">Our Services</h3>
+
+    <div class="services">
+      <div class="card">
+        <h4>Film Production</h4>
+        <p>High-quality short films, feature films & cinematic storytelling.</p>
+      </div>
+
+      <div class="card">
+        <h4>Ad Films</h4>
+        <p>Creative commercials & brand storytelling for digital platforms.</p>
+      </div>
+
+      <div class="card">
+        <h4>Music Videos</h4>
+        <p>Stylish, story-driven & visually stunning music video production.</p>
+      </div>
+
+      <div class="card">
+        <h4>Editing & Post Production</h4>
+        <p>Professional editing, color grading, sound design & VFX.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 SIF Productions (SII Film) | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
